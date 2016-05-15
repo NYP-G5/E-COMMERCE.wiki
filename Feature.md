@@ -1,4 +1,5 @@
-Login (Lisa/Ramadhan)
+#Login (Lisa/Ramadhan)
+
 Users can login if they have already registered for a G-Five account or willing to login using social media method such as FB. Otherwise, they need to register a G-Five account or can continue as guest account.
 
 A One-Time-Password code will be sent to the user’s email or mobile phone upon entering the correct username and password.
@@ -230,12 +231,3 @@ White list the request URL (This can prevent the bad data from being entered dir
 (Kang Chang Long)
 (Umar)
 (Lisa)
-
-Other features (KIV)
-Login - Facial Recognition
-Login - QR Code
-Login - Fingerprint.
-Chatroom page (Communication Security)
-Public room
-Private room/Private Message(This requires encryption/hashing)
-Mouse cursor with the virtual keyboard to login (prevent keylogger)

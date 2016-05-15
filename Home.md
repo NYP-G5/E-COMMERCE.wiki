@@ -4,8 +4,8 @@ G-Five or G-5 is an ECommerce Website that provides good quality products via on
 
 
 
-Nur Ramadhan Bin Jumali 
-Chia Ming Ying 
-Kang Chang Long 
-Muhd Umar Bin Zulkifli 
-Yik  Yongni Lisa 
+* Nur Ramadhan Bin Jumali 
+* Chia Ming Ying 
+* Kang Chang Long 
+* Muhd Umar Bin Zulkifli 
+* Yik  Yongni Lisa 
